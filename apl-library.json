@@ -1,0 +1,20 @@
+{
+  "name": "libarchive_c",
+  "package": "libarchive-c",
+  "version": "1.0.0",
+  "title": "مكتبة libarchive_c — مكتبة libarchive للغة APL للغة APL",
+  "description": "مكتبة libarchive للغة APL. كلمات عربية للغة APL تلف حزمة libarchive.",
+  "entry": "libarchive_c_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libarchive-c"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libarchive_c"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libarchive_c"
+}
