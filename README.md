@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة libarchive_c للغة APL
 
 مكتبة libarchive للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `libarchive`.
